@@ -1,0 +1,12 @@
+# Ignore Maven build output
+target/
+*.class
+
+# Ignore IntelliJ specific files
+.idea/
+*.iml
+out/
+gen/
+
+# Ignore log files
+*.log
