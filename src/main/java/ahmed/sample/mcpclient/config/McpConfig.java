@@ -15,7 +15,7 @@ public class McpConfig {
 
     @Bean
     public McpSyncClient mcpClient() {
-        var transport = HttpClientSseClientTransport.builder("http://localhost:6274/sse")
+        var transport = HttpClientSseClientTransport.builder("http://localhost:9090/sse")
                 .build();
         // Point to your Python server's SSE endpoint
         var client = McpClient.sync(transport).build();

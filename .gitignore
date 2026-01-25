@@ -9,4 +9,4 @@ out/
 gen/
 
 # Ignore log files
-*.log
+*.logcitr
